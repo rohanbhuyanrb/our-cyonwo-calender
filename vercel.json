@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/fetch-events",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "path": "/api/cron/fetch-trending",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "path": "/api/cron/cleanup-events",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}
